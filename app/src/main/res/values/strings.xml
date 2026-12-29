@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VeloPlayer</string>
+    <string name="tagline">Offline &amp; Live Video Player • Ad-Free</string>
+
+    <!-- Navigation -->
+    <string name="nav_videos">Videos</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_stream">Stream</string>
+    <string name="nav_space">Space</string>
+
+    <!-- Common -->
+    <string name="search_hint">Search videos, folders or channels…</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="play">Play</string>
+    <string name="close">Close</string>
+    <string name="reset">Reset</string>
+    <string name="ok">OK</string>
+    <string name="retry">Retry</string>
+    <string name="add">Add</string>
+    <string name="copy_url">Copy Link</string>
+    <string name="copied">Link copied</string>
+    <string name="share">Share</string>
+    <string name="all">All</string>
+    <string name="favorites">Favorites</string>
+    <string name="recent">Recent</string>
+
+    <!-- Permissions -->
+    <string name="perm_title">Access Local Videos</string>
+    <string name="perm_desc">Grant storage permission to browse and organize your offline videos automatically. Zero data leaves your phone.</string>
+    <string name="perm_grant">Allow Access</string>
+    <string name="pick_file">Open File</string>
+
+    <!-- Library -->
+    <string name="continue_watching">Continue Watching</string>
+    <string name="no_videos_title">No videos found</string>
+    <string name="no_videos_desc">Tap "Open File" to pick any video, or allow media permission to scan your device.</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_date">Newest</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_duration">Duration</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_views">Most Watched</string>
+    <string name="assign_tag">Set Label</string>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="remove_favorite">Remove Favorite</string>
+    <string name="move_private">Move to Private Space</string>
+    <string name="remove_private">Remove from Private Space</string>
+    <string name="video_info">Video Info</string>
+    <string name="videos_count">%1$d videos</string>
+
+    <!-- Stream -->
+    <string name="stream_title">Online &amp; Live Streams</string>
+    <string name="stream_url_label">Video or Live Stream URL</string>
+    <string name="stream_url_hint">https://… (.m3u8, .mpd, .mp4, .mkv, .ts, rtsp://, rtmp://)</string>
+    <string name="stream_name_label">Title (optional)</string>
+    <string name="stream_headers">Advanced Headers (User-Agent, Referer, Cookie)</string>
+    <string name="stream_play_now">Play Stream</string>
+    <string name="stream_save">Save Link</string>
+    <string name="saved_streams">Saved Links &amp; History</string>
+    <string name="playlists_title">M3U / IPTV Playlists</string>
+    <string name="import_m3u_url">Import M3U URL</string>
+    <string name="import_m3u_file">Open M3U File</string>
+    <string name="m3u_url_hint">https://example.com/playlist.m3u</string>
+    <string name="m3u_loading">Loading playlist…</string>
+    <string name="m3u_loaded">Loaded %1$d channels</string>
+    <string name="m3u_error">Failed to load playlist</string>
+    <string name="sample_streams">Quick Test Streams</string>
+    <string name="no_saved_streams">No saved streams yet. Paste any URL above to start watching!</string>
+    <string name="live_badge">LIVE</string>
+
+    <!-- Space & Settings -->
+    <string name="private_space">Private Space</string>
+    <string name="private_locked">Locked — Enter 4-digit PIN to view hidden videos</string>
+    <string name="private_setup">Set a 4-digit PIN to protect private videos</string>
+    <string name="private_unlock">Unlock</string>
+    <string name="private_lock">Lock Now</string>
+    <string name="wrong_pin">Incorrect PIN</string>
+    <string name="custom_labels">Custom Labels &amp; Categories</string>
+    <string name="new_label_hint">New label name…</string>
+    <string name="settings_title">Player Preferences</string>
+    <string name="pref_language">Language</string>
+    <string name="pref_lang_system">System</string>
+    <string name="pref_auto_resume">Auto-Resume Playback</string>
+    <string name="pref_gestures">Touch Gestures (Brightness / Volume / Seek)</string>
+    <string name="pref_keep_screen_on">Keep Screen On While Playing</string>
+    <string name="pref_default_speed">Default Playback Speed</string>
+    <string name="pref_default_preset">Default Picture Preset</string>
+    <string name="about_title">About VeloPlayer</string>
+    <string name="ad_free_badge">100% Ad-Free • Zero Trackers • Open Source</string>
+    <string name="supported_formats_label">Supported Formats &amp; Protocols</string>
+
+    <!-- Player -->
+    <string name="go_live">GO LIVE</string>
+    <string name="locked">Controls Locked</string>
+    <string name="unlock_hint">Tap lock icon to unlock</string>
+    <string name="speed_2x_hold">2× Speed</string>
+    <string name="picture_enhance">Picture Enhance</string>
+    <string name="brightness">Brightness</string>
+    <string name="contrast">Contrast</string>
+    <string name="saturation">Saturation</string>
+    <string name="warmth">Warmth Filter</string>
+    <string name="audio_boost">Audio Boost</string>
+    <string name="playback_speed">Speed</string>
+    <string name="tracks_quality">Quality &amp; Audio</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="load_external_sub">Load Subtitle File (.srt / .vtt / .ass)</string>
+    <string name="disable_subtitles">Off</string>
+    <string name="sleep_timer">Sleep Timer</string>
+    <string name="sleep_off">Off</string>
+    <string name="sleep_end_of_video">End of Video</string>
+    <string name="aspect_fit">Fit</string>
+    <string name="aspect_fill">Fill</string>
+    <string name="aspect_zoom">Zoom</string>
+    <string name="playback_error">Unable to play this video or stream</string>
+    <string name="error_retry_headers">Tip: Some streams require a custom User-Agent or Referer header.</string>
+</resources>

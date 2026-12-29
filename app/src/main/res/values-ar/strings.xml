@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VeloPlayer</string>
+    <string name="tagline">مشغل فيديو أوفلاين وبث مباشر • بدون إعلانات</string>
+
+    <!-- Navigation -->
+    <string name="nav_videos">الفيديوهات</string>
+    <string name="nav_folders">المجلدات</string>
+    <string name="nav_stream">بث مباشر</string>
+    <string name="nav_space">مساحتي</string>
+
+    <!-- Common -->
+    <string name="search_hint">ابحث في الفيديوهات أو المجلدات أو القنوات…</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="play">تشغيل</string>
+    <string name="close">إغلاق</string>
+    <string name="reset">إعادة ضبط</string>
+    <string name="ok">موافق</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="add">إضافة</string>
+    <string name="copy_url">نسخ الرابط</string>
+    <string name="copied">تم نسخ الرابط</string>
+    <string name="share">مشاركة</string>
+    <string name="all">الكل</string>
+    <string name="favorites">المفضلة</string>
+    <string name="recent">الأخيرة</string>
+
+    <!-- Permissions -->
+    <string name="perm_title">الوصول للفيديوهات المحلية</string>
+    <string name="perm_desc">اسمح للتطبيق بالوصول إلى الفيديوهات على جهازك لتنظيمها وتشغيلها أوفلاين. لا تغادر أي بيانات هاتفك.</string>
+    <string name="perm_grant">منح الصلاحية</string>
+    <string name="pick_file">فتح ملف</string>
+
+    <!-- Library -->
+    <string name="continue_watching">أكمل المشاهدة</string>
+    <string name="no_videos_title">لا توجد فيديوهات</string>
+    <string name="no_videos_desc">اضغط «فتح ملف» لاختيار فيديو، أو اسمح بالوصول للوسائط لفحص جهازك.</string>
+    <string name="sort_by">ترتيب حسب</string>
+    <string name="sort_date">الأحدث</string>
+    <string name="sort_name">الاسم</string>
+    <string name="sort_duration">المدة</string>
+    <string name="sort_size">الحجم</string>
+    <string name="sort_views">الأكثر مشاهدة</string>
+    <string name="assign_tag">تعيين تصنيف</string>
+    <string name="add_favorite">إضافة للمفضلة</string>
+    <string name="remove_favorite">إزالة من المفضلة</string>
+    <string name="move_private">نقل إلى المساحة الخاصة</string>
+    <string name="remove_private">إخراج من المساحة الخاصة</string>
+    <string name="video_info">معلومات الفيديو</string>
+    <string name="videos_count">%1$d فيديو</string>
+
+    <!-- Stream -->
+    <string name="stream_title">البث المباشر والروابط</string>
+    <string name="stream_url_label">رابط فيديو أو بث مباشر</string>
+    <string name="stream_url_hint">https://… (.m3u8, .mpd, .mp4, .mkv, .ts, rtsp://, rtmp://)</string>
+    <string name="stream_name_label">اسم مخصص (اختياري)</string>
+    <string name="stream_headers">ترويسات متقدمة (User-Agent, Referer, Cookie)</string>
+    <string name="stream_play_now">تشغيل الرابط</string>
+    <string name="stream_save">حفظ الرابط</string>
+    <string name="saved_streams">الروابط المحفوظة والسجل</string>
+    <string name="playlists_title">قوائم M3U / IPTV</string>
+    <string name="import_m3u_url">استيراد رابط M3U</string>
+    <string name="import_m3u_file">فتح ملف M3U</string>
+    <string name="m3u_url_hint">https://example.com/playlist.m3u</string>
+    <string name="m3u_loading">جاري تحميل القائمة…</string>
+    <string name="m3u_loaded">تم تحميل %1$d قناة</string>
+    <string name="m3u_error">تعذر تحميل القائمة</string>
+    <string name="sample_streams">روابط تجريبية جاهزة</string>
+    <string name="no_saved_streams">لا توجد روابط محفوظة بعد. الصق أي رابط بالأعلى للتشغيل فوراً!</string>
+    <string name="live_badge">مباشر</string>
+
+    <!-- Space & Settings -->
+    <string name="private_space">المساحة الخاصة</string>
+    <string name="private_locked">مقفلة — أدخل الرمز السري المكون من 4 أرقام</string>
+    <string name="private_setup">قم بتعيين رمز سري من 4 أرقام لحماية فيديوهاتك</string>
+    <string name="private_unlock">فتح القفل</string>
+    <string name="private_lock">قفل الآن</string>
+    <string name="wrong_pin">الرمز السري غير صحيح</string>
+    <string name="custom_labels">التصنيفات والفئات المخصصة</string>
+    <string name="new_label_hint">اسم تصنيف جديد…</string>
+    <string name="settings_title">إعدادات المشغل</string>
+    <string name="pref_language">اللغة</string>
+    <string name="pref_lang_system">تلقائي (النظام)</string>
+    <string name="pref_auto_resume">استكمال التشغيل تلقائياً</string>
+    <string name="pref_gestures">إيماءات اللمس (السطوع / الصوت / التقديم)</string>
+    <string name="pref_keep_screen_on">إبقاء الشاشة مضاءة أثناء التشغيل</string>
+    <string name="pref_default_speed">سرعة التشغيل الافتراضية</string>
+    <string name="pref_default_preset">نمط تحسين الصورة الافتراضي</string>
+    <string name="about_title">عن VeloPlayer</string>
+    <string name="ad_free_badge">بدون إعلانات 100% • بدون تتبع • مفتوح المصدر</string>
+    <string name="supported_formats_label">الصيغ والبروتوكولات المدعومة</string>
+
+    <!-- Player -->
+    <string name="go_live">عودة للبث المباشر</string>
+    <string name="locked">تم قفل التحكم</string>
+    <string name="unlock_hint">اضغط أيقونة القفل للفتح</string>
+    <string name="speed_2x_hold">سرعة 2×</string>
+    <string name="picture_enhance">تحسين الصورة</string>
+    <string name="brightness">السطوع</string>
+    <string name="contrast">التباين</string>
+    <string name="saturation">التشبع اللوني</string>
+    <string name="warmth">فلتر الدفء</string>
+    <string name="audio_boost">تقوية الصوت</string>
+    <string name="playback_speed">السرعة</string>
+    <string name="tracks_quality">الجودة والصوت</string>
+    <string name="subtitles">الترجمة</string>
+    <string name="load_external_sub">تحميل ملف ترجمة (.srt / .vtt / .ass)</string>
+    <string name="disable_subtitles">إيقاف</string>
+    <string name="sleep_timer">مؤقت النوم</string>
+    <string name="sleep_off">إيقاف</string>
+    <string name="sleep_end_of_video">نهاية الفيديو</string>
+    <string name="aspect_fit">ملاءمة</string>
+    <string name="aspect_fill">ملء الشاشة</string>
+    <string name="aspect_zoom">تكبير</string>
+    <string name="playback_error">تعذر تشغيل هذا الفيديو أو الرابط</string>
+    <string name="error_retry_headers">نصيحة: بعض روابط البث تحتاج إلى User-Agent أو Referer مخصص.</string>
+</resources>
